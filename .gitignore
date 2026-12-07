@@ -1,4 +1,6 @@
 out/
+target/
 .idea/
 *.iml
+.vs/
 .DS_Store
